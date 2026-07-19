@@ -1,0 +1,16 @@
+{
+  "_comment": "Add email OR username entries here to grant admin access to those accounts.",
+  "_note": "Matching is case-insensitive. Restart the backend after editing this file.",
+  "admins": [
+    {
+      "email": "admin@nexclip.local",
+      "username": "admin",
+      "note": "Default super-admin account"
+    },
+    {
+      "email": "sainived2026@gmail.com",
+      "username": "sainived2026",
+      "note": "NexClip Admin Account"
+    }
+  ]
+}

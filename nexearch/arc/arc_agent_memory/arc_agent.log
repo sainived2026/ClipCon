@@ -1,0 +1,422 @@
+21:03:12 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+21:03:12 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+21:03:12 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+21:03:12 | arc_agent.core               | INFO    | Memory system initialized
+21:03:12 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+21:03:12 | arc_agent.core               | INFO    | Streaming manager initialized
+21:03:12 | arc_agent.core               | INFO    | Conversation engine wired
+21:03:12 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 56ms ===
+21:03:12 | arc_agent.core               | INFO    |     bridge: 2 tools
+21:03:12 | arc_agent.core               | INFO    |     client: 4 tools
+21:03:12 | arc_agent.core               | INFO    |     communication: 1 tools
+21:03:12 | arc_agent.core               | INFO    |     credentials: 2 tools
+21:03:12 | arc_agent.core               | INFO    |     data: 3 tools
+21:03:12 | arc_agent.core               | INFO    |     evolution: 3 tools
+21:03:12 | arc_agent.core               | INFO    |     meta: 6 tools
+21:03:12 | arc_agent.core               | INFO    |     pipeline: 3 tools
+21:03:12 | arc_agent.core               | INFO    |     storage: 1 tools
+21:07:24 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+21:07:24 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+21:07:24 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+21:07:24 | arc_agent.core               | INFO    | Memory system initialized
+21:07:24 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+21:07:24 | arc_agent.core               | INFO    | Streaming manager initialized
+21:07:24 | arc_agent.core               | INFO    | Conversation engine wired
+21:07:24 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 29ms ===
+21:07:24 | arc_agent.core               | INFO    |     bridge: 2 tools
+21:07:24 | arc_agent.core               | INFO    |     client: 4 tools
+21:07:24 | arc_agent.core               | INFO    |     communication: 1 tools
+21:07:24 | arc_agent.core               | INFO    |     credentials: 2 tools
+21:07:24 | arc_agent.core               | INFO    |     data: 3 tools
+21:07:24 | arc_agent.core               | INFO    |     evolution: 3 tools
+21:07:24 | arc_agent.core               | INFO    |     meta: 6 tools
+21:07:24 | arc_agent.core               | INFO    |     pipeline: 3 tools
+21:07:24 | arc_agent.core               | INFO    |     storage: 1 tools
+21:07:59 | arc_agent.websocket          | INFO    | WebSocket connected: admin (total: 1)
+21:07:59 | arc_agent.websocket          | INFO    | WebSocket disconnected: admin
+21:08:02 | arc_agent.websocket          | INFO    | WebSocket connected: admin (total: 1)
+21:08:05 | arc_agent.websocket          | INFO    | WebSocket disconnected: admin
+21:19:57 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+21:19:57 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+21:19:57 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+21:19:57 | arc_agent.core               | INFO    | Memory system initialized
+21:19:57 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+21:19:57 | arc_agent.core               | INFO    | Streaming manager initialized
+21:19:57 | arc_agent.core               | INFO    | Conversation engine wired
+21:19:57 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 29ms ===
+21:19:57 | arc_agent.core               | INFO    |     bridge: 2 tools
+21:19:57 | arc_agent.core               | INFO    |     client: 4 tools
+21:19:57 | arc_agent.core               | INFO    |     communication: 1 tools
+21:19:57 | arc_agent.core               | INFO    |     credentials: 2 tools
+21:19:57 | arc_agent.core               | INFO    |     data: 3 tools
+21:19:57 | arc_agent.core               | INFO    |     evolution: 3 tools
+21:19:57 | arc_agent.core               | INFO    |     meta: 6 tools
+21:19:57 | arc_agent.core               | INFO    |     pipeline: 3 tools
+21:19:57 | arc_agent.core               | INFO    |     storage: 1 tools
+21:19:57 | arc_agent.server             | INFO    | === Arc Agent Backend shutting down ===
+21:19:57 | arc_agent.core               | INFO    | === Arc Agent shutting down ===
+21:21:15 | arc_agent.websocket          | INFO    | WebSocket connected: admin (total: 1)
+21:21:15 | arc_agent.websocket          | INFO    | WebSocket disconnected: admin
+21:21:32 | arc_agent.websocket          | INFO    | WebSocket connected: admin (total: 1)
+21:21:41 | arc_agent.websocket          | INFO    | WebSocket disconnected: admin
+21:53:40 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+21:53:40 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+21:53:40 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+21:53:40 | arc_agent.core               | INFO    | Memory system initialized
+21:53:40 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+21:53:40 | arc_agent.core               | INFO    | Streaming manager initialized
+21:53:40 | arc_agent.core               | INFO    | Conversation engine wired
+21:53:40 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 34ms ===
+21:53:40 | arc_agent.core               | INFO    |     bridge: 2 tools
+21:53:40 | arc_agent.core               | INFO    |     client: 4 tools
+21:53:40 | arc_agent.core               | INFO    |     communication: 1 tools
+21:53:40 | arc_agent.core               | INFO    |     credentials: 2 tools
+21:53:40 | arc_agent.core               | INFO    |     data: 3 tools
+21:53:40 | arc_agent.core               | INFO    |     evolution: 3 tools
+21:53:40 | arc_agent.core               | INFO    |     meta: 6 tools
+21:53:40 | arc_agent.core               | INFO    |     pipeline: 3 tools
+21:53:40 | arc_agent.core               | INFO    |     storage: 1 tools
+21:53:55 | arc_agent.websocket          | INFO    | WebSocket connected: admin (total: 1)
+21:54:00 | arc_agent.websocket          | INFO    | WebSocket disconnected: admin
+21:54:05 | arc_agent.websocket          | INFO    | WebSocket connected: admin (total: 1)
+21:54:05 | arc_agent.websocket          | INFO    | WebSocket disconnected: admin
+21:58:04 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+21:58:04 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+21:58:04 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+21:58:04 | arc_agent.core               | INFO    | Memory system initialized
+21:58:04 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+21:58:04 | arc_agent.core               | INFO    | Streaming manager initialized
+21:58:04 | arc_agent.core               | INFO    | Conversation engine wired
+21:58:04 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 28ms ===
+21:58:04 | arc_agent.core               | INFO    |     bridge: 2 tools
+21:58:04 | arc_agent.core               | INFO    |     client: 4 tools
+21:58:04 | arc_agent.core               | INFO    |     communication: 1 tools
+21:58:04 | arc_agent.core               | INFO    |     credentials: 2 tools
+21:58:04 | arc_agent.core               | INFO    |     data: 3 tools
+21:58:04 | arc_agent.core               | INFO    |     evolution: 3 tools
+21:58:04 | arc_agent.core               | INFO    |     meta: 6 tools
+21:58:04 | arc_agent.core               | INFO    |     pipeline: 3 tools
+21:58:04 | arc_agent.core               | INFO    |     storage: 1 tools
+22:05:30 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+22:05:30 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+22:05:30 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+22:05:30 | arc_agent.core               | INFO    | Memory system initialized
+22:05:30 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+22:05:30 | arc_agent.core               | INFO    | Streaming manager initialized
+22:05:30 | arc_agent.core               | INFO    | Conversation engine wired
+22:05:30 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 31ms ===
+22:05:30 | arc_agent.core               | INFO    |     bridge: 2 tools
+22:05:30 | arc_agent.core               | INFO    |     client: 4 tools
+22:05:30 | arc_agent.core               | INFO    |     communication: 1 tools
+22:05:30 | arc_agent.core               | INFO    |     credentials: 2 tools
+22:05:30 | arc_agent.core               | INFO    |     data: 3 tools
+22:05:30 | arc_agent.core               | INFO    |     evolution: 3 tools
+22:05:30 | arc_agent.core               | INFO    |     meta: 6 tools
+22:05:30 | arc_agent.core               | INFO    |     pipeline: 3 tools
+22:05:30 | arc_agent.core               | INFO    |     storage: 1 tools
+10:37:11 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+10:37:11 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+10:37:11 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+10:37:11 | arc_agent.core               | INFO    | Memory system initialized
+10:37:11 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+10:37:11 | arc_agent.core               | INFO    | Streaming manager initialized
+10:37:11 | arc_agent.core               | INFO    | Conversation engine wired
+10:37:11 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 28ms ===
+10:37:11 | arc_agent.core               | INFO    |     bridge: 2 tools
+10:37:11 | arc_agent.core               | INFO    |     client: 4 tools
+10:37:11 | arc_agent.core               | INFO    |     communication: 1 tools
+10:37:11 | arc_agent.core               | INFO    |     credentials: 2 tools
+10:37:11 | arc_agent.core               | INFO    |     data: 3 tools
+10:37:11 | arc_agent.core               | INFO    |     evolution: 3 tools
+10:37:11 | arc_agent.core               | INFO    |     meta: 6 tools
+10:37:11 | arc_agent.core               | INFO    |     pipeline: 3 tools
+10:37:11 | arc_agent.core               | INFO    |     storage: 1 tools
+11:03:16 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+11:03:16 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+11:03:16 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+11:03:16 | arc_agent.core               | INFO    | Memory system initialized
+11:03:16 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+11:03:16 | arc_agent.core               | INFO    | Streaming manager initialized
+11:03:16 | arc_agent.core               | INFO    | Conversation engine wired
+11:03:16 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 23ms ===
+11:03:16 | arc_agent.core               | INFO    |     bridge: 2 tools
+11:03:16 | arc_agent.core               | INFO    |     client: 4 tools
+11:03:16 | arc_agent.core               | INFO    |     communication: 1 tools
+11:03:16 | arc_agent.core               | INFO    |     credentials: 2 tools
+11:03:16 | arc_agent.core               | INFO    |     data: 3 tools
+11:03:16 | arc_agent.core               | INFO    |     evolution: 3 tools
+11:03:16 | arc_agent.core               | INFO    |     meta: 6 tools
+11:03:16 | arc_agent.core               | INFO    |     pipeline: 3 tools
+11:03:16 | arc_agent.core               | INFO    |     storage: 1 tools
+11:07:11 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+11:07:11 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+11:07:11 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+11:07:11 | arc_agent.core               | INFO    | Memory system initialized
+11:07:11 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+11:07:11 | arc_agent.core               | INFO    | Streaming manager initialized
+11:07:11 | arc_agent.core               | INFO    | Conversation engine wired
+11:07:11 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 23ms ===
+11:07:11 | arc_agent.core               | INFO    |     bridge: 2 tools
+11:07:11 | arc_agent.core               | INFO    |     client: 4 tools
+11:07:11 | arc_agent.core               | INFO    |     communication: 1 tools
+11:07:11 | arc_agent.core               | INFO    |     credentials: 2 tools
+11:07:11 | arc_agent.core               | INFO    |     data: 3 tools
+11:07:11 | arc_agent.core               | INFO    |     evolution: 3 tools
+11:07:11 | arc_agent.core               | INFO    |     meta: 6 tools
+11:07:11 | arc_agent.core               | INFO    |     pipeline: 3 tools
+11:07:11 | arc_agent.core               | INFO    |     storage: 1 tools
+11:25:10 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+11:25:10 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+11:25:10 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+11:25:10 | arc_agent.core               | INFO    | Memory system initialized
+11:25:10 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+11:25:10 | arc_agent.core               | INFO    | Streaming manager initialized
+11:25:10 | arc_agent.core               | INFO    | Conversation engine wired
+11:25:10 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 23ms ===
+11:25:10 | arc_agent.core               | INFO    |     bridge: 2 tools
+11:25:10 | arc_agent.core               | INFO    |     client: 4 tools
+11:25:10 | arc_agent.core               | INFO    |     communication: 1 tools
+11:25:10 | arc_agent.core               | INFO    |     credentials: 2 tools
+11:25:10 | arc_agent.core               | INFO    |     data: 3 tools
+11:25:10 | arc_agent.core               | INFO    |     evolution: 3 tools
+11:25:10 | arc_agent.core               | INFO    |     meta: 6 tools
+11:25:10 | arc_agent.core               | INFO    |     pipeline: 3 tools
+11:25:10 | arc_agent.core               | INFO    |     storage: 1 tools
+11:38:35 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+11:38:35 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+11:38:35 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+11:38:35 | arc_agent.core               | INFO    | Memory system initialized
+11:38:35 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+11:38:35 | arc_agent.core               | INFO    | Streaming manager initialized
+11:38:35 | arc_agent.core               | INFO    | Conversation engine wired
+11:38:35 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 25ms ===
+11:38:35 | arc_agent.core               | INFO    |     bridge: 2 tools
+11:38:35 | arc_agent.core               | INFO    |     client: 4 tools
+11:38:35 | arc_agent.core               | INFO    |     communication: 1 tools
+11:38:35 | arc_agent.core               | INFO    |     credentials: 2 tools
+11:38:35 | arc_agent.core               | INFO    |     data: 3 tools
+11:38:35 | arc_agent.core               | INFO    |     evolution: 3 tools
+11:38:35 | arc_agent.core               | INFO    |     meta: 6 tools
+11:38:35 | arc_agent.core               | INFO    |     pipeline: 3 tools
+11:38:35 | arc_agent.core               | INFO    |     storage: 1 tools
+11:47:25 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+11:47:25 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+11:47:25 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+11:47:25 | arc_agent.core               | INFO    | Memory system initialized
+11:47:25 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+11:47:25 | arc_agent.core               | INFO    | Streaming manager initialized
+11:47:25 | arc_agent.core               | INFO    | Conversation engine wired
+11:47:25 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 40ms ===
+11:47:25 | arc_agent.core               | INFO    |     bridge: 2 tools
+11:47:25 | arc_agent.core               | INFO    |     client: 4 tools
+11:47:25 | arc_agent.core               | INFO    |     communication: 1 tools
+11:47:25 | arc_agent.core               | INFO    |     credentials: 2 tools
+11:47:25 | arc_agent.core               | INFO    |     data: 3 tools
+11:47:25 | arc_agent.core               | INFO    |     evolution: 3 tools
+11:47:25 | arc_agent.core               | INFO    |     meta: 6 tools
+11:47:25 | arc_agent.core               | INFO    |     pipeline: 3 tools
+11:47:25 | arc_agent.core               | INFO    |     storage: 1 tools
+11:59:41 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+11:59:41 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+11:59:41 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+11:59:41 | arc_agent.core               | INFO    | Memory system initialized
+11:59:41 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+11:59:41 | arc_agent.core               | INFO    | Streaming manager initialized
+11:59:41 | arc_agent.core               | INFO    | Conversation engine wired
+11:59:41 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 36ms ===
+11:59:41 | arc_agent.core               | INFO    |     bridge: 2 tools
+11:59:41 | arc_agent.core               | INFO    |     client: 4 tools
+11:59:41 | arc_agent.core               | INFO    |     communication: 1 tools
+11:59:41 | arc_agent.core               | INFO    |     credentials: 2 tools
+11:59:41 | arc_agent.core               | INFO    |     data: 3 tools
+11:59:41 | arc_agent.core               | INFO    |     evolution: 3 tools
+11:59:41 | arc_agent.core               | INFO    |     meta: 6 tools
+11:59:41 | arc_agent.core               | INFO    |     pipeline: 3 tools
+11:59:41 | arc_agent.core               | INFO    |     storage: 1 tools
+12:03:27 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+12:03:27 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+12:03:27 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+12:03:27 | arc_agent.core               | INFO    | Memory system initialized
+12:03:27 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+12:03:27 | arc_agent.core               | INFO    | Streaming manager initialized
+12:03:27 | arc_agent.core               | INFO    | Conversation engine wired
+12:03:27 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 26ms ===
+12:03:27 | arc_agent.core               | INFO    |     bridge: 2 tools
+12:03:27 | arc_agent.core               | INFO    |     client: 4 tools
+12:03:27 | arc_agent.core               | INFO    |     communication: 1 tools
+12:03:27 | arc_agent.core               | INFO    |     credentials: 2 tools
+12:03:27 | arc_agent.core               | INFO    |     data: 3 tools
+12:03:27 | arc_agent.core               | INFO    |     evolution: 3 tools
+12:03:27 | arc_agent.core               | INFO    |     meta: 6 tools
+12:03:27 | arc_agent.core               | INFO    |     pipeline: 3 tools
+12:03:27 | arc_agent.core               | INFO    |     storage: 1 tools
+12:03:27 | arc_agent.server             | INFO    | === Arc Agent Backend shutting down ===
+12:03:27 | arc_agent.core               | INFO    | === Arc Agent shutting down ===
+12:03:32 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+12:03:32 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+12:03:32 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+12:03:32 | arc_agent.core               | INFO    | Memory system initialized
+12:03:32 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+12:03:32 | arc_agent.core               | INFO    | Streaming manager initialized
+12:03:32 | arc_agent.core               | INFO    | Conversation engine wired
+12:03:32 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 24ms ===
+12:03:32 | arc_agent.core               | INFO    |     bridge: 2 tools
+12:03:32 | arc_agent.core               | INFO    |     client: 4 tools
+12:03:32 | arc_agent.core               | INFO    |     communication: 1 tools
+12:03:32 | arc_agent.core               | INFO    |     credentials: 2 tools
+12:03:32 | arc_agent.core               | INFO    |     data: 3 tools
+12:03:32 | arc_agent.core               | INFO    |     evolution: 3 tools
+12:03:32 | arc_agent.core               | INFO    |     meta: 6 tools
+12:03:32 | arc_agent.core               | INFO    |     pipeline: 3 tools
+12:03:32 | arc_agent.core               | INFO    |     storage: 1 tools
+12:19:22 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+12:19:22 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+12:19:22 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+12:19:22 | arc_agent.core               | INFO    | Memory system initialized
+12:19:22 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+12:19:22 | arc_agent.core               | INFO    | Streaming manager initialized
+12:19:22 | arc_agent.core               | INFO    | Conversation engine wired
+12:19:22 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 28ms ===
+12:19:22 | arc_agent.core               | INFO    |     bridge: 2 tools
+12:19:22 | arc_agent.core               | INFO    |     client: 4 tools
+12:19:22 | arc_agent.core               | INFO    |     communication: 1 tools
+12:19:22 | arc_agent.core               | INFO    |     credentials: 2 tools
+12:19:22 | arc_agent.core               | INFO    |     data: 3 tools
+12:19:22 | arc_agent.core               | INFO    |     evolution: 3 tools
+12:19:22 | arc_agent.core               | INFO    |     meta: 6 tools
+12:19:22 | arc_agent.core               | INFO    |     pipeline: 3 tools
+12:19:22 | arc_agent.core               | INFO    |     storage: 1 tools
+12:25:46 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+12:25:46 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+12:25:46 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+12:25:46 | arc_agent.core               | INFO    | Memory system initialized
+12:25:46 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+12:25:46 | arc_agent.core               | INFO    | Streaming manager initialized
+12:25:46 | arc_agent.core               | INFO    | Conversation engine wired
+12:25:46 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 27ms ===
+12:25:46 | arc_agent.core               | INFO    |     bridge: 2 tools
+12:25:46 | arc_agent.core               | INFO    |     client: 4 tools
+12:25:46 | arc_agent.core               | INFO    |     communication: 1 tools
+12:25:46 | arc_agent.core               | INFO    |     credentials: 2 tools
+12:25:46 | arc_agent.core               | INFO    |     data: 3 tools
+12:25:46 | arc_agent.core               | INFO    |     evolution: 3 tools
+12:25:46 | arc_agent.core               | INFO    |     meta: 6 tools
+12:25:46 | arc_agent.core               | INFO    |     pipeline: 3 tools
+12:25:46 | arc_agent.core               | INFO    |     storage: 1 tools
+12:26:47 | arc_agent.websocket          | INFO    | WebSocket connected: admin (total: 1)
+12:26:50 | arc_agent.websocket          | INFO    | WebSocket disconnected: admin
+12:29:55 | arc_agent.websocket          | INFO    | WebSocket connected: admin (total: 1)
+12:29:56 | arc_agent.websocket          | INFO    | WebSocket disconnected: admin
+12:37:56 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+12:37:56 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+12:37:56 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+12:37:56 | arc_agent.core               | INFO    | Memory system initialized
+12:37:56 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+12:37:56 | arc_agent.core               | INFO    | Streaming manager initialized
+12:37:56 | arc_agent.core               | INFO    | Conversation engine wired
+12:37:56 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 25ms ===
+12:37:56 | arc_agent.core               | INFO    |     bridge: 2 tools
+12:37:56 | arc_agent.core               | INFO    |     client: 4 tools
+12:37:56 | arc_agent.core               | INFO    |     communication: 1 tools
+12:37:56 | arc_agent.core               | INFO    |     credentials: 2 tools
+12:37:56 | arc_agent.core               | INFO    |     data: 3 tools
+12:37:56 | arc_agent.core               | INFO    |     evolution: 3 tools
+12:37:56 | arc_agent.core               | INFO    |     meta: 6 tools
+12:37:56 | arc_agent.core               | INFO    |     pipeline: 3 tools
+12:37:56 | arc_agent.core               | INFO    |     storage: 1 tools
+19:04:07 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+19:04:07 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+19:04:07 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+19:04:07 | arc_agent.core               | INFO    | Memory system initialized
+19:04:07 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+19:04:07 | arc_agent.core               | INFO    | Streaming manager initialized
+19:04:07 | arc_agent.core               | INFO    | Conversation engine wired
+19:04:07 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 27ms ===
+19:04:07 | arc_agent.core               | INFO    |     bridge: 2 tools
+19:04:07 | arc_agent.core               | INFO    |     client: 4 tools
+19:04:07 | arc_agent.core               | INFO    |     communication: 1 tools
+19:04:07 | arc_agent.core               | INFO    |     credentials: 2 tools
+19:04:07 | arc_agent.core               | INFO    |     data: 3 tools
+19:04:07 | arc_agent.core               | INFO    |     evolution: 3 tools
+19:04:07 | arc_agent.core               | INFO    |     meta: 6 tools
+19:04:07 | arc_agent.core               | INFO    |     pipeline: 3 tools
+19:04:07 | arc_agent.core               | INFO    |     storage: 1 tools
+19:07:46 | httpx                        | INFO    | HTTP Request: GET https://www.instagram.com/partnerships594/ "HTTP/1.1 200 OK"
+19:07:46 | httpx                        | INFO    | HTTP Request: GET https://app.metricool.com/api/admin/simpleProfiles "HTTP/1.1 200 "
+19:19:06 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+19:19:06 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+19:19:06 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+19:19:06 | arc_agent.core               | INFO    | Memory system initialized
+19:19:06 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+19:19:06 | arc_agent.core               | INFO    | Streaming manager initialized
+19:19:06 | arc_agent.core               | INFO    | Conversation engine wired
+19:19:06 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 22ms ===
+19:19:06 | arc_agent.core               | INFO    |     bridge: 2 tools
+19:19:06 | arc_agent.core               | INFO    |     client: 4 tools
+19:19:06 | arc_agent.core               | INFO    |     communication: 1 tools
+19:19:06 | arc_agent.core               | INFO    |     credentials: 2 tools
+19:19:06 | arc_agent.core               | INFO    |     data: 3 tools
+19:19:06 | arc_agent.core               | INFO    |     evolution: 3 tools
+19:19:06 | arc_agent.core               | INFO    |     meta: 6 tools
+19:19:06 | arc_agent.core               | INFO    |     pipeline: 3 tools
+19:19:06 | arc_agent.core               | INFO    |     storage: 1 tools
+19:20:04 | httpx                        | INFO    | HTTP Request: GET https://www.instagram.com/partnerships594/ "HTTP/1.1 200 OK"
+19:20:04 | httpx                        | INFO    | HTTP Request: GET https://app.metricool.com/api/admin/simpleProfiles "HTTP/1.1 200 "
+19:20:06 | httpx                        | INFO    | HTTP Request: GET https://www.tiktok.com/@tboy.moments "HTTP/1.1 302 Moved Temporarily"
+19:20:07 | httpx                        | INFO    | HTTP Request: GET https://www.tiktok.com/in/about "HTTP/1.1 200 OK"
+19:20:07 | httpx                        | INFO    | HTTP Request: GET https://app.metricool.com/api/admin/simpleProfiles "HTTP/1.1 200 "
+19:20:10 | httpx                        | INFO    | HTTP Request: GET https://www.youtube.com/channel/UCbQ6sceqrlKojnaykiDnmIQ "HTTP/1.1 200 OK"
+19:20:11 | httpx                        | INFO    | HTTP Request: GET https://app.metricool.com/api/admin/simpleProfiles "HTTP/1.1 200 "
+19:23:45 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+19:23:45 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+19:23:45 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+19:23:45 | arc_agent.core               | INFO    | Memory system initialized
+19:23:45 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+19:23:45 | arc_agent.core               | INFO    | Streaming manager initialized
+19:23:45 | arc_agent.core               | INFO    | Conversation engine wired
+19:23:45 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 22ms ===
+19:23:45 | arc_agent.core               | INFO    |     bridge: 2 tools
+19:23:45 | arc_agent.core               | INFO    |     client: 4 tools
+19:23:45 | arc_agent.core               | INFO    |     communication: 1 tools
+19:23:45 | arc_agent.core               | INFO    |     credentials: 2 tools
+19:23:45 | arc_agent.core               | INFO    |     data: 3 tools
+19:23:45 | arc_agent.core               | INFO    |     evolution: 3 tools
+19:23:45 | arc_agent.core               | INFO    |     meta: 6 tools
+19:23:45 | arc_agent.core               | INFO    |     pipeline: 3 tools
+19:23:45 | arc_agent.core               | INFO    |     storage: 1 tools
+19:24:18 | arc_agent.websocket          | INFO    | WebSocket connected: admin (total: 1)
+19:24:24 | arc_agent.websocket          | INFO    | WebSocket disconnected: admin
+19:58:54 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+19:58:54 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+19:58:54 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+19:58:54 | arc_agent.core               | INFO    | Memory system initialized
+19:58:54 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+19:58:54 | arc_agent.core               | INFO    | Streaming manager initialized
+19:58:54 | arc_agent.core               | INFO    | Conversation engine wired
+19:58:54 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 20ms ===
+19:58:54 | arc_agent.core               | INFO    |     bridge: 2 tools
+19:58:54 | arc_agent.core               | INFO    |     client: 4 tools
+19:58:54 | arc_agent.core               | INFO    |     communication: 1 tools
+19:58:54 | arc_agent.core               | INFO    |     credentials: 2 tools
+19:58:54 | arc_agent.core               | INFO    |     data: 3 tools
+19:58:54 | arc_agent.core               | INFO    |     evolution: 3 tools
+19:58:54 | arc_agent.core               | INFO    |     meta: 6 tools
+19:58:54 | arc_agent.core               | INFO    |     pipeline: 3 tools
+19:58:54 | arc_agent.core               | INFO    |     storage: 1 tools
+20:36:56 | arc_agent.server             | INFO    | === Arc Agent Backend v1.0 starting on port 8003 ===
+20:36:56 | arc_agent.core               | INFO    | === Arc Agent v1.0 — Starting Up ===
+20:36:56 | arc_agent.core               | INFO    | Registered 19 Arc Agent tools
+20:36:56 | arc_agent.core               | INFO    | Memory system initialized
+20:36:56 | arc_agent.core               | INFO    | Sub-agent registry: 6 agents
+20:36:56 | arc_agent.core               | INFO    | Streaming manager initialized
+20:36:56 | arc_agent.core               | INFO    | Conversation engine wired
+20:36:56 | arc_agent.core               | INFO    | === Arc Agent ONLINE — 25 tools across 9 categories — 23ms ===
+20:36:56 | arc_agent.core               | INFO    |     bridge: 2 tools
+20:36:56 | arc_agent.core               | INFO    |     client: 4 tools
+20:36:56 | arc_agent.core               | INFO    |     communication: 1 tools
+20:36:56 | arc_agent.core               | INFO    |     credentials: 2 tools
+20:36:56 | arc_agent.core               | INFO    |     data: 3 tools
+20:36:56 | arc_agent.core               | INFO    |     evolution: 3 tools
+20:36:56 | arc_agent.core               | INFO    |     meta: 6 tools
+20:36:56 | arc_agent.core               | INFO    |     pipeline: 3 tools
+20:36:56 | arc_agent.core               | INFO    |     storage: 1 tools

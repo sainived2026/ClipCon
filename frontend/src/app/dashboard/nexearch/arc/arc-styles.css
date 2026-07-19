@@ -1,0 +1,180 @@
+/* ═══════════════════════════════════════════════════════════════
+   Arc Agent — Premium Design System (Green/Forest)
+   ═══════════════════════════════════════════════════════════════ */
+
+:root {
+    /* Background System */
+    --arc-bg-void: #000000;
+    --arc-bg-base: #0E120F; /* Match Global cc-bg */
+    --arc-bg-surface: #141A16; /* Match Global cc-bg-card */
+    --arc-bg-elevated: #1B2420;
+    --arc-bg-overlay: rgba(20, 26, 22, 0.85);
+
+    /* Border System */
+    --arc-border-subtle: rgba(76, 149, 108, 0.08);
+    --arc-border-default: rgba(76, 149, 108, 0.15);
+    --arc-border-strong: rgba(76, 149, 108, 0.3);
+    --arc-border-glow: rgba(76, 149, 108, 0.5);
+
+    /* Accent System - Green Focus */
+    --arc-accent: #4C956C; /* Green */
+    --arc-accent-secondary: #2C6E49; /* Forest */
+    --arc-accent-tertiary: #D68C45; /* Copper highlight */
+    --arc-accent-success: #4C956C;
+    --arc-accent-warning: #D68C45;
+    --arc-accent-critical: #C74B50;
+
+    /* Glow Colors */
+    --arc-glow-green: rgba(76, 149, 108, 0.15);
+    --arc-glow-forest: rgba(44, 110, 73, 0.15);
+    --arc-glow-copper: rgba(214, 140, 69, 0.12);
+
+    /* Text System */
+    --arc-text-primary: #F0EDD8; /* Creamy White */
+    --arc-text-secondary: #96A68E;
+    --arc-text-tertiary: #5C7060;
+    --arc-text-accent: #4C956C;
+    --arc-text-code: #D68C45;
+}
+
+/* ── Hidden Scrollbar ──────────────── */
+html, body, body > div, main, .arc-scroll {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+html::-webkit-scrollbar, body::-webkit-scrollbar, body > div::-webkit-scrollbar, main::-webkit-scrollbar, .arc-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+/* ── Avatar Animations (Re-mapped to image container) ── */
+@keyframes arc-ring-rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes arc-pulse-glow {
+    0%, 100% { opacity: 0.5; box-shadow: 0 0 15px var(--arc-glow-green); }
+    50% { opacity: 1; box-shadow: 0 0 30px var(--arc-accent); }
+}
+
+@keyframes arc-respond-wave {
+    0% { transform: scale(1); opacity: 0.8; }
+    100% { transform: scale(1.5); opacity: 0; }
+}
+
+/* ── Avatar Image Wrapper ── */
+.arc-img-avatar {
+    border-radius: 50%;
+    border: 2px solid transparent;
+    padding: 2px;
+    background: linear-gradient(135deg, var(--arc-accent), var(--arc-accent-secondary));
+    position: relative;
+    z-index: 10;
+}
+.arc-avatar-idle .arc-img-avatar {
+    animation: arc-pulse-glow 5s ease-in-out infinite;
+}
+.arc-avatar-thinking .arc-img-avatar {
+    animation: arc-pulse-glow 2s ease-in-out infinite;
+}
+.arc-avatar-responding .arc-img-avatar {
+    animation: arc-pulse-glow 1s ease-in-out infinite;
+}
+.arc-avatar-responding::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 1px solid var(--arc-accent);
+    animation: arc-respond-wave 1.5s ease-out infinite;
+    z-index: 1;
+}
+
+/* ── Glassmorphism ────────────────────────────────────────────── */
+.arc-glass {
+    background: rgba(20, 26, 22, 0.75);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--arc-border-subtle);
+}
+
+/* ── Cursor Blink ────────────────────────────────── */
+@keyframes arc-cursor-blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+.arc-cursor::after {
+    content: '▋';
+    color: var(--arc-accent);
+    animation: arc-cursor-blink 1s step-end infinite;
+    margin-left: 2px;
+}
+
+/* ── Quick Action Chip ────────────────────────────────────────── */
+.arc-chip {
+    background: rgba(76, 149, 108, 0.08); /* Green */
+    border: 1px solid rgba(76, 149, 108, 0.25);
+    border-radius: 9999px;
+    padding: 6px 14px;
+    font-size: 13px;
+    color: var(--arc-text-accent);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+    backdrop-filter: blur(8px);
+}
+.arc-chip:hover {
+    background: rgba(76, 149, 108, 0.15);
+    border-color: rgba(76, 149, 108, 0.5);
+    box-shadow: 0 0 16px rgba(76, 149, 108, 0.2);
+    transform: translateY(-1px);
+}
+
+/* ── Thinking Dots ────────────────────────────────────────────── */
+@keyframes arc-dot-pulse {
+    0%, 80%, 100% { opacity: 0.3; transform: scale(0.8); }
+    40% { opacity: 1; transform: scale(1); background: var(--arc-accent-secondary); }
+}
+.arc-dot { animation: arc-dot-pulse 1.4s ease-in-out infinite; background: var(--arc-accent); }
+.arc-dot:nth-child(2) { animation-delay: 0.2s; }
+.arc-dot:nth-child(3) { animation-delay: 0.4s; }
+
+/* ── Rich Response Cards ──────────────────────────────────────── */
+.arc-card {
+    background: var(--arc-bg-surface);
+    border: 1px solid var(--arc-border-default);
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 8px 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+.arc-card-header {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--arc-border-subtle);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--arc-text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: rgba(255,255,255,0.02);
+}
+.arc-card-body {
+    padding: 14px;
+}
+
+/* ── Conversation Sidebar Item ────────────────────────────────── */
+.arc-conv-item {
+    padding: 10px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border-left: 2px solid transparent;
+    margin-bottom: 2px;
+}
+.arc-conv-item:hover {
+    background: rgba(255,255,255,0.03);
+}
+.arc-conv-item.active {
+    background: rgba(76, 149, 108, 0.08); /* Green tinted */
+    border-left-color: var(--arc-accent);
+}

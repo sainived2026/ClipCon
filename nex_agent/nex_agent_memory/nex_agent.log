@@ -1,0 +1,904 @@
+21:03:12 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+21:03:12 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+21:03:12 | nex_agent.core               | INFO    | Registered 75 standard tools
+21:03:12 | nex_agent.knowledge_index    | INFO    | Codebase index built: 281 files in 0.4s
+21:03:12 | nex_agent.core               | INFO    | Knowledge index built
+21:03:12 | nex_agent.core               | INFO    | Runtime monitor initialized
+21:03:12 | nex_agent.core               | INFO    | Memory system initialized
+21:03:12 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+21:03:12 | nex_agent.core               | INFO    | Command bus initialized
+21:03:13 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/ClipCon.db
+21:03:13 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+21:03:13 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+21:03:13 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 830ms ===
+21:03:13 | nex_agent.core               | INFO    |     agent: 4 tools
+21:03:13 | nex_agent.core               | INFO    |     client: 5 tools
+21:03:13 | nex_agent.core               | INFO    |     config: 3 tools
+21:03:13 | nex_agent.core               | INFO    |     database: 4 tools
+21:03:13 | nex_agent.core               | INFO    |     filesystem: 7 tools
+21:03:13 | nex_agent.core               | INFO    |     network: 3 tools
+21:03:13 | nex_agent.core               | INFO    |     nexearch: 13 tools
+21:03:13 | nex_agent.core               | INFO    |     notification: 4 tools
+21:03:13 | nex_agent.core               | INFO    |     process: 6 tools
+21:03:13 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+21:03:13 | nex_agent.core               | INFO    |     skill: 6 tools
+21:03:13 | nex_agent.core               | INFO    |     storage: 5 tools
+21:03:13 | nex_agent.core               | INFO    |     upload: 2 tools
+21:03:13 | nex_agent.core               | INFO    |     video: 4 tools
+21:03:13 | nex_agent.core               | INFO    |     writing: 6 tools
+21:03:13 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+21:03:13 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+21:03:13 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+21:03:13 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+21:03:13 | nex_agent.server             | INFO    | NotificationMonitor background task started
+21:07:24 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+21:07:24 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+21:07:24 | nex_agent.core               | INFO    | Registered 75 standard tools
+21:07:24 | nex_agent.knowledge_index    | INFO    | Codebase index built: 282 files in 0.4s
+21:07:24 | nex_agent.core               | INFO    | Knowledge index built
+21:07:24 | nex_agent.core               | INFO    | Runtime monitor initialized
+21:07:24 | nex_agent.core               | INFO    | Memory system initialized
+21:07:24 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+21:07:24 | nex_agent.core               | INFO    | Command bus initialized
+21:07:24 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/ClipCon.db
+21:07:24 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+21:07:24 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+21:07:24 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 702ms ===
+21:07:24 | nex_agent.core               | INFO    |     agent: 4 tools
+21:07:24 | nex_agent.core               | INFO    |     client: 5 tools
+21:07:24 | nex_agent.core               | INFO    |     config: 3 tools
+21:07:24 | nex_agent.core               | INFO    |     database: 4 tools
+21:07:24 | nex_agent.core               | INFO    |     filesystem: 7 tools
+21:07:24 | nex_agent.core               | INFO    |     network: 3 tools
+21:07:24 | nex_agent.core               | INFO    |     nexearch: 13 tools
+21:07:24 | nex_agent.core               | INFO    |     notification: 4 tools
+21:07:24 | nex_agent.core               | INFO    |     process: 6 tools
+21:07:24 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+21:07:24 | nex_agent.core               | INFO    |     skill: 6 tools
+21:07:24 | nex_agent.core               | INFO    |     storage: 5 tools
+21:07:24 | nex_agent.core               | INFO    |     upload: 2 tools
+21:07:24 | nex_agent.core               | INFO    |     video: 4 tools
+21:07:24 | nex_agent.core               | INFO    |     writing: 6 tools
+21:07:24 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+21:07:24 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+21:07:24 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+21:07:24 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+21:07:24 | nex_agent.server             | INFO    | NotificationMonitor background task started
+21:07:35 | nex_agent.llm_provider       | INFO    |   Provider: gemini | model=gemini-3.1-flash-lite-preview | key=AIzaSyByP41d...
+21:07:35 | nex_agent.llm_provider       | INFO    |   Provider: openrouter | model=qwen/qwen3.6-plus:free | key=sk-or-v1-5b8...
+21:07:35 | nex_agent.llm_provider       | INFO    | LLM chain: ['gemini', 'openrouter'] -- active: gemini
+21:07:35 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+21:07:36 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+21:07:55 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+21:07:55 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+21:07:56 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+21:07:56 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (0 total)
+21:07:59 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+21:08:00 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+21:08:00 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+21:08:05 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+21:08:06 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+21:08:06 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (2 total)
+21:08:07 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (1 total)
+21:08:08 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (2 total)
+21:08:08 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (1 total)
+21:08:09 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (2 total)
+21:08:10 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+21:08:10 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+21:08:11 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (3 total)
+21:08:25 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+21:09:21 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+21:09:37 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (4 total)
+21:09:38 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (3 total)
+21:09:40 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (4 total)
+21:09:43 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (5 total)
+21:09:45 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (4 total)
+21:09:46 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (5 total)
+21:09:47 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+21:09:47 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+21:10:01 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (6 total)
+21:10:02 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (5 total)
+21:10:04 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (6 total)
+21:12:39 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (7 total)
+21:12:39 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (6 total)
+21:12:42 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (7 total)
+21:13:03 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (8 total)
+21:13:07 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (7 total)
+21:13:09 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+21:13:10 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (8 total)
+21:16:09 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+21:16:12 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+21:16:12 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+21:16:13 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (9 total)
+21:16:13 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (8 total)
+21:16:16 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (9 total)
+21:19:57 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+21:19:57 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+21:19:57 | nex_agent.core               | INFO    | Registered 75 standard tools
+21:19:58 | nex_agent.knowledge_index    | INFO    | Codebase index built: 281 files in 0.4s
+21:19:58 | nex_agent.core               | INFO    | Knowledge index built
+21:19:58 | nex_agent.core               | INFO    | Runtime monitor initialized
+21:19:58 | nex_agent.core               | INFO    | Memory system initialized
+21:19:58 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+21:19:58 | nex_agent.core               | INFO    | Command bus initialized
+21:19:58 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/ClipCon.db
+21:19:58 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+21:19:58 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+21:19:58 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 690ms ===
+21:19:58 | nex_agent.core               | INFO    |     agent: 4 tools
+21:19:58 | nex_agent.core               | INFO    |     client: 5 tools
+21:19:58 | nex_agent.core               | INFO    |     config: 3 tools
+21:19:58 | nex_agent.core               | INFO    |     database: 4 tools
+21:19:58 | nex_agent.core               | INFO    |     filesystem: 7 tools
+21:19:58 | nex_agent.core               | INFO    |     network: 3 tools
+21:19:58 | nex_agent.core               | INFO    |     nexearch: 13 tools
+21:19:58 | nex_agent.core               | INFO    |     notification: 4 tools
+21:19:58 | nex_agent.core               | INFO    |     process: 6 tools
+21:19:58 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+21:19:58 | nex_agent.core               | INFO    |     skill: 6 tools
+21:19:58 | nex_agent.core               | INFO    |     storage: 5 tools
+21:19:58 | nex_agent.core               | INFO    |     upload: 2 tools
+21:19:58 | nex_agent.core               | INFO    |     video: 4 tools
+21:19:58 | nex_agent.core               | INFO    |     writing: 6 tools
+21:19:58 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+21:19:58 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+21:19:58 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+21:19:58 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+21:19:58 | nex_agent.server             | INFO    | NotificationMonitor background task started
+21:19:58 | nex_agent.server             | INFO    | === Nex Agent Backend shutting down ===
+21:19:58 | nex_agent.core               | INFO    | === Nex Agent shutting down ===
+21:19:58 | nex_agent.notification_monitor | INFO    | NotificationMonitor stopped
+21:20:04 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (8 total)
+21:20:04 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (7 total)
+21:20:04 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (6 total)
+21:20:04 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (5 total)
+21:20:04 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (4 total)
+21:20:04 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (3 total)
+21:20:04 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (2 total)
+21:20:04 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (1 total)
+21:20:04 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (0 total)
+21:20:06 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+21:20:07 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+21:20:07 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+21:20:08 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (0 total)
+21:20:10 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+21:20:25 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (2 total)
+21:20:26 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (1 total)
+21:20:26 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+21:20:28 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (2 total)
+21:20:37 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+21:21:12 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+21:21:12 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+21:21:42 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+21:53:40 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+21:53:40 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+21:53:40 | nex_agent.core               | INFO    | Registered 75 standard tools
+21:53:40 | nex_agent.knowledge_index    | INFO    | Codebase index built: 281 files in 0.5s
+21:53:40 | nex_agent.core               | INFO    | Knowledge index built
+21:53:40 | nex_agent.core               | INFO    | Runtime monitor initialized
+21:53:40 | nex_agent.core               | INFO    | Memory system initialized
+21:53:40 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+21:53:40 | nex_agent.core               | INFO    | Command bus initialized
+21:53:41 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/ClipCon.db
+21:53:41 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+21:53:41 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+21:53:41 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 741ms ===
+21:53:41 | nex_agent.core               | INFO    |     agent: 4 tools
+21:53:41 | nex_agent.core               | INFO    |     client: 5 tools
+21:53:41 | nex_agent.core               | INFO    |     config: 3 tools
+21:53:41 | nex_agent.core               | INFO    |     database: 4 tools
+21:53:41 | nex_agent.core               | INFO    |     filesystem: 7 tools
+21:53:41 | nex_agent.core               | INFO    |     network: 3 tools
+21:53:41 | nex_agent.core               | INFO    |     nexearch: 13 tools
+21:53:41 | nex_agent.core               | INFO    |     notification: 4 tools
+21:53:41 | nex_agent.core               | INFO    |     process: 6 tools
+21:53:41 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+21:53:41 | nex_agent.core               | INFO    |     skill: 6 tools
+21:53:41 | nex_agent.core               | INFO    |     storage: 5 tools
+21:53:41 | nex_agent.core               | INFO    |     upload: 2 tools
+21:53:41 | nex_agent.core               | INFO    |     video: 4 tools
+21:53:41 | nex_agent.core               | INFO    |     writing: 6 tools
+21:53:41 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+21:53:41 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+21:53:41 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+21:53:41 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+21:53:41 | nex_agent.server             | INFO    | NotificationMonitor background task started
+21:53:49 | nex_agent.llm_provider       | INFO    |   Provider: gemini | model=gemini-3.1-flash-lite-preview | key=AIzaSyByP41d...
+21:53:49 | nex_agent.llm_provider       | INFO    |   Provider: openrouter | model=qwen/qwen3.6-plus:free | key=sk-or-v1-5b8...
+21:53:49 | nex_agent.llm_provider       | INFO    | LLM chain: ['gemini', 'openrouter'] -- active: gemini
+21:53:49 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+21:53:52 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+21:53:54 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+21:53:54 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (0 total)
+21:53:57 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+21:54:01 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (2 total)
+21:54:02 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (1 total)
+21:54:04 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (2 total)
+21:54:16 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (3 total)
+21:56:51 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (2 total)
+21:56:51 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (3 total)
+21:58:04 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+21:58:04 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+21:58:04 | nex_agent.core               | INFO    | Registered 75 standard tools
+21:58:05 | nex_agent.knowledge_index    | INFO    | Codebase index built: 281 files in 0.4s
+21:58:05 | nex_agent.core               | INFO    | Knowledge index built
+21:58:05 | nex_agent.core               | INFO    | Runtime monitor initialized
+21:58:05 | nex_agent.core               | INFO    | Memory system initialized
+21:58:05 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+21:58:05 | nex_agent.core               | INFO    | Command bus initialized
+21:58:05 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/ClipCon.db
+21:58:05 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+21:58:05 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+21:58:05 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 662ms ===
+21:58:05 | nex_agent.core               | INFO    |     agent: 4 tools
+21:58:05 | nex_agent.core               | INFO    |     client: 5 tools
+21:58:05 | nex_agent.core               | INFO    |     config: 3 tools
+21:58:05 | nex_agent.core               | INFO    |     database: 4 tools
+21:58:05 | nex_agent.core               | INFO    |     filesystem: 7 tools
+21:58:05 | nex_agent.core               | INFO    |     network: 3 tools
+21:58:05 | nex_agent.core               | INFO    |     nexearch: 13 tools
+21:58:05 | nex_agent.core               | INFO    |     notification: 4 tools
+21:58:05 | nex_agent.core               | INFO    |     process: 6 tools
+21:58:05 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+21:58:05 | nex_agent.core               | INFO    |     skill: 6 tools
+21:58:05 | nex_agent.core               | INFO    |     storage: 5 tools
+21:58:05 | nex_agent.core               | INFO    |     upload: 2 tools
+21:58:05 | nex_agent.core               | INFO    |     video: 4 tools
+21:58:05 | nex_agent.core               | INFO    |     writing: 6 tools
+21:58:05 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+21:58:05 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+21:58:05 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+21:58:05 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+21:58:05 | nex_agent.server             | INFO    | NotificationMonitor background task started
+21:58:06 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+21:58:06 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (2 total)
+21:58:06 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (3 total)
+21:58:06 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (2 total)
+21:58:06 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (1 total)
+21:58:06 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (0 total)
+21:58:07 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+21:58:11 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (0 total)
+21:58:12 | nex_agent.llm_provider       | INFO    |   Provider: gemini | model=gemini-3.1-flash-lite-preview | key=AIzaSyByP41d...
+21:58:12 | nex_agent.llm_provider       | INFO    |   Provider: openrouter | model=qwen/qwen3.6-plus:free | key=sk-or-v1-5b8...
+21:58:12 | nex_agent.llm_provider       | INFO    | LLM chain: ['gemini', 'openrouter'] -- active: gemini
+21:58:13 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+21:58:13 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+21:58:14 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+21:58:14 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (0 total)
+21:58:15 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+21:58:17 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (2 total)
+22:02:05 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (1 total)
+22:02:05 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (0 total)
+22:05:30 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+22:05:30 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+22:05:30 | nex_agent.core               | INFO    | Registered 75 standard tools
+22:05:30 | nex_agent.knowledge_index    | INFO    | Codebase index built: 281 files in 0.4s
+22:05:30 | nex_agent.core               | INFO    | Knowledge index built
+22:05:30 | nex_agent.core               | INFO    | Runtime monitor initialized
+22:05:30 | nex_agent.core               | INFO    | Memory system initialized
+22:05:30 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+22:05:30 | nex_agent.core               | INFO    | Command bus initialized
+22:05:30 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/ClipCon.db
+22:05:31 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+22:05:31 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+22:05:31 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 685ms ===
+22:05:31 | nex_agent.core               | INFO    |     agent: 4 tools
+22:05:31 | nex_agent.core               | INFO    |     client: 5 tools
+22:05:31 | nex_agent.core               | INFO    |     config: 3 tools
+22:05:31 | nex_agent.core               | INFO    |     database: 4 tools
+22:05:31 | nex_agent.core               | INFO    |     filesystem: 7 tools
+22:05:31 | nex_agent.core               | INFO    |     network: 3 tools
+22:05:31 | nex_agent.core               | INFO    |     nexearch: 13 tools
+22:05:31 | nex_agent.core               | INFO    |     notification: 4 tools
+22:05:31 | nex_agent.core               | INFO    |     process: 6 tools
+22:05:31 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+22:05:31 | nex_agent.core               | INFO    |     skill: 6 tools
+22:05:31 | nex_agent.core               | INFO    |     storage: 5 tools
+22:05:31 | nex_agent.core               | INFO    |     upload: 2 tools
+22:05:31 | nex_agent.core               | INFO    |     video: 4 tools
+22:05:31 | nex_agent.core               | INFO    |     writing: 6 tools
+22:05:31 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+22:05:31 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+22:05:31 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+22:05:31 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+22:05:31 | nex_agent.server             | INFO    | NotificationMonitor background task started
+10:37:11 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+10:37:11 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+10:37:11 | nex_agent.core               | INFO    | Registered 75 standard tools
+10:37:12 | nex_agent.knowledge_index    | INFO    | Codebase index built: 285 files in 0.5s
+10:37:12 | nex_agent.core               | INFO    | Knowledge index built
+10:37:12 | nex_agent.core               | INFO    | Runtime monitor initialized
+10:37:12 | nex_agent.core               | INFO    | Memory system initialized
+10:37:12 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+10:37:12 | nex_agent.core               | INFO    | Command bus initialized
+10:37:12 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/nexclip.db
+10:37:12 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+10:37:12 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+10:37:12 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 817ms ===
+10:37:12 | nex_agent.core               | INFO    |     agent: 4 tools
+10:37:12 | nex_agent.core               | INFO    |     client: 5 tools
+10:37:12 | nex_agent.core               | INFO    |     config: 3 tools
+10:37:12 | nex_agent.core               | INFO    |     database: 4 tools
+10:37:12 | nex_agent.core               | INFO    |     filesystem: 7 tools
+10:37:12 | nex_agent.core               | INFO    |     network: 3 tools
+10:37:12 | nex_agent.core               | INFO    |     nexearch: 13 tools
+10:37:12 | nex_agent.core               | INFO    |     notification: 4 tools
+10:37:12 | nex_agent.core               | INFO    |     process: 6 tools
+10:37:12 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+10:37:12 | nex_agent.core               | INFO    |     skill: 6 tools
+10:37:12 | nex_agent.core               | INFO    |     storage: 5 tools
+10:37:12 | nex_agent.core               | INFO    |     upload: 2 tools
+10:37:12 | nex_agent.core               | INFO    |     video: 4 tools
+10:37:12 | nex_agent.core               | INFO    |     writing: 6 tools
+10:37:12 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+10:37:12 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+10:37:12 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+10:37:12 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+10:37:12 | nex_agent.server             | INFO    | NotificationMonitor background task started
+11:03:16 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+11:03:16 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+11:03:16 | nex_agent.core               | INFO    | Registered 75 standard tools
+11:03:16 | nex_agent.knowledge_index    | INFO    | Codebase index built: 285 files in 0.4s
+11:03:16 | nex_agent.core               | INFO    | Knowledge index built
+11:03:16 | nex_agent.core               | INFO    | Runtime monitor initialized
+11:03:16 | nex_agent.core               | INFO    | Memory system initialized
+11:03:16 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+11:03:16 | nex_agent.core               | INFO    | Command bus initialized
+11:03:16 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/nexclip.db
+11:03:16 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+11:03:16 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+11:03:16 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 675ms ===
+11:03:16 | nex_agent.core               | INFO    |     agent: 4 tools
+11:03:16 | nex_agent.core               | INFO    |     client: 5 tools
+11:03:16 | nex_agent.core               | INFO    |     config: 3 tools
+11:03:16 | nex_agent.core               | INFO    |     database: 4 tools
+11:03:16 | nex_agent.core               | INFO    |     filesystem: 7 tools
+11:03:16 | nex_agent.core               | INFO    |     network: 3 tools
+11:03:16 | nex_agent.core               | INFO    |     nexearch: 13 tools
+11:03:16 | nex_agent.core               | INFO    |     notification: 4 tools
+11:03:16 | nex_agent.core               | INFO    |     process: 6 tools
+11:03:16 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+11:03:16 | nex_agent.core               | INFO    |     skill: 6 tools
+11:03:16 | nex_agent.core               | INFO    |     storage: 5 tools
+11:03:16 | nex_agent.core               | INFO    |     upload: 2 tools
+11:03:16 | nex_agent.core               | INFO    |     video: 4 tools
+11:03:16 | nex_agent.core               | INFO    |     writing: 6 tools
+11:03:16 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+11:03:16 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+11:03:16 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+11:03:16 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+11:03:16 | nex_agent.server             | INFO    | NotificationMonitor background task started
+11:07:11 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+11:07:11 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+11:07:11 | nex_agent.core               | INFO    | Registered 75 standard tools
+11:07:12 | nex_agent.knowledge_index    | INFO    | Codebase index built: 285 files in 0.4s
+11:07:12 | nex_agent.core               | INFO    | Knowledge index built
+11:07:12 | nex_agent.core               | INFO    | Runtime monitor initialized
+11:07:12 | nex_agent.core               | INFO    | Memory system initialized
+11:07:12 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+11:07:12 | nex_agent.core               | INFO    | Command bus initialized
+11:07:12 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/nexclip.db
+11:07:12 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+11:07:12 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+11:07:12 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 700ms ===
+11:07:12 | nex_agent.core               | INFO    |     agent: 4 tools
+11:07:12 | nex_agent.core               | INFO    |     client: 5 tools
+11:07:12 | nex_agent.core               | INFO    |     config: 3 tools
+11:07:12 | nex_agent.core               | INFO    |     database: 4 tools
+11:07:12 | nex_agent.core               | INFO    |     filesystem: 7 tools
+11:07:12 | nex_agent.core               | INFO    |     network: 3 tools
+11:07:12 | nex_agent.core               | INFO    |     nexearch: 13 tools
+11:07:12 | nex_agent.core               | INFO    |     notification: 4 tools
+11:07:12 | nex_agent.core               | INFO    |     process: 6 tools
+11:07:12 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+11:07:12 | nex_agent.core               | INFO    |     skill: 6 tools
+11:07:12 | nex_agent.core               | INFO    |     storage: 5 tools
+11:07:12 | nex_agent.core               | INFO    |     upload: 2 tools
+11:07:12 | nex_agent.core               | INFO    |     video: 4 tools
+11:07:12 | nex_agent.core               | INFO    |     writing: 6 tools
+11:07:12 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+11:07:12 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+11:07:12 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+11:07:12 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+11:07:12 | nex_agent.server             | INFO    | NotificationMonitor background task started
+11:25:10 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+11:25:10 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+11:25:10 | nex_agent.core               | INFO    | Registered 75 standard tools
+11:25:10 | nex_agent.knowledge_index    | INFO    | Codebase index built: 285 files in 0.4s
+11:25:10 | nex_agent.core               | INFO    | Knowledge index built
+11:25:10 | nex_agent.core               | INFO    | Runtime monitor initialized
+11:25:10 | nex_agent.core               | INFO    | Memory system initialized
+11:25:10 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+11:25:10 | nex_agent.core               | INFO    | Command bus initialized
+11:25:11 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/nexclip.db
+11:25:11 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+11:25:11 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+11:25:11 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 672ms ===
+11:25:11 | nex_agent.core               | INFO    |     agent: 4 tools
+11:25:11 | nex_agent.core               | INFO    |     client: 5 tools
+11:25:11 | nex_agent.core               | INFO    |     config: 3 tools
+11:25:11 | nex_agent.core               | INFO    |     database: 4 tools
+11:25:11 | nex_agent.core               | INFO    |     filesystem: 7 tools
+11:25:11 | nex_agent.core               | INFO    |     network: 3 tools
+11:25:11 | nex_agent.core               | INFO    |     nexearch: 13 tools
+11:25:11 | nex_agent.core               | INFO    |     notification: 4 tools
+11:25:11 | nex_agent.core               | INFO    |     process: 6 tools
+11:25:11 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+11:25:11 | nex_agent.core               | INFO    |     skill: 6 tools
+11:25:11 | nex_agent.core               | INFO    |     storage: 5 tools
+11:25:11 | nex_agent.core               | INFO    |     upload: 2 tools
+11:25:11 | nex_agent.core               | INFO    |     video: 4 tools
+11:25:11 | nex_agent.core               | INFO    |     writing: 6 tools
+11:25:11 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+11:25:11 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+11:25:11 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+11:25:11 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+11:25:11 | nex_agent.server             | INFO    | NotificationMonitor background task started
+11:28:19 | nex_agent.llm_provider       | INFO    |   Provider: gemini | model=gemini-3.1-flash-lite-preview | key=AIzaSyByP41d...
+11:28:19 | nex_agent.llm_provider       | INFO    |   Provider: openrouter | model=qwen/qwen3.6-plus:free | key=sk-or-v1-5b8...
+11:28:19 | nex_agent.llm_provider       | INFO    | LLM chain: ['gemini', 'openrouter'] -- active: gemini
+11:28:19 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+11:28:24 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+11:28:26 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+11:28:26 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+11:38:35 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+11:38:35 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+11:38:35 | nex_agent.core               | INFO    | Registered 75 standard tools
+11:38:36 | nex_agent.knowledge_index    | INFO    | Codebase index built: 285 files in 0.4s
+11:38:36 | nex_agent.core               | INFO    | Knowledge index built
+11:38:36 | nex_agent.core               | INFO    | Runtime monitor initialized
+11:38:36 | nex_agent.core               | INFO    | Memory system initialized
+11:38:36 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+11:38:36 | nex_agent.core               | INFO    | Command bus initialized
+11:38:36 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/nexclip.db
+11:38:36 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+11:38:36 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+11:38:36 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 705ms ===
+11:38:36 | nex_agent.core               | INFO    |     agent: 4 tools
+11:38:36 | nex_agent.core               | INFO    |     client: 5 tools
+11:38:36 | nex_agent.core               | INFO    |     config: 3 tools
+11:38:36 | nex_agent.core               | INFO    |     database: 4 tools
+11:38:36 | nex_agent.core               | INFO    |     filesystem: 7 tools
+11:38:36 | nex_agent.core               | INFO    |     network: 3 tools
+11:38:36 | nex_agent.core               | INFO    |     nexearch: 13 tools
+11:38:36 | nex_agent.core               | INFO    |     notification: 4 tools
+11:38:36 | nex_agent.core               | INFO    |     process: 6 tools
+11:38:36 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+11:38:36 | nex_agent.core               | INFO    |     skill: 6 tools
+11:38:36 | nex_agent.core               | INFO    |     storage: 5 tools
+11:38:36 | nex_agent.core               | INFO    |     upload: 2 tools
+11:38:36 | nex_agent.core               | INFO    |     video: 4 tools
+11:38:36 | nex_agent.core               | INFO    |     writing: 6 tools
+11:38:36 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+11:38:36 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+11:38:36 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+11:38:36 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+11:38:36 | nex_agent.server             | INFO    | NotificationMonitor background task started
+11:47:25 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+11:47:25 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+11:47:25 | nex_agent.core               | INFO    | Registered 75 standard tools
+11:47:26 | nex_agent.knowledge_index    | INFO    | Codebase index built: 285 files in 0.5s
+11:47:26 | nex_agent.core               | INFO    | Knowledge index built
+11:47:26 | nex_agent.core               | INFO    | Runtime monitor initialized
+11:47:26 | nex_agent.core               | INFO    | Memory system initialized
+11:47:26 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+11:47:26 | nex_agent.core               | INFO    | Command bus initialized
+11:47:26 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/nexclip.db
+11:47:26 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+11:47:26 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+11:47:26 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 757ms ===
+11:47:26 | nex_agent.core               | INFO    |     agent: 4 tools
+11:47:26 | nex_agent.core               | INFO    |     client: 5 tools
+11:47:26 | nex_agent.core               | INFO    |     config: 3 tools
+11:47:26 | nex_agent.core               | INFO    |     database: 4 tools
+11:47:26 | nex_agent.core               | INFO    |     filesystem: 7 tools
+11:47:26 | nex_agent.core               | INFO    |     network: 3 tools
+11:47:26 | nex_agent.core               | INFO    |     nexearch: 13 tools
+11:47:26 | nex_agent.core               | INFO    |     notification: 4 tools
+11:47:26 | nex_agent.core               | INFO    |     process: 6 tools
+11:47:26 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+11:47:26 | nex_agent.core               | INFO    |     skill: 6 tools
+11:47:26 | nex_agent.core               | INFO    |     storage: 5 tools
+11:47:26 | nex_agent.core               | INFO    |     upload: 2 tools
+11:47:26 | nex_agent.core               | INFO    |     video: 4 tools
+11:47:26 | nex_agent.core               | INFO    |     writing: 6 tools
+11:47:26 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+11:47:26 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+11:47:26 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+11:47:26 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+11:47:26 | nex_agent.server             | INFO    | NotificationMonitor background task started
+11:59:41 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+11:59:41 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+11:59:41 | nex_agent.core               | INFO    | Registered 75 standard tools
+11:59:42 | nex_agent.knowledge_index    | INFO    | Codebase index built: 285 files in 0.9s
+11:59:42 | nex_agent.core               | INFO    | Knowledge index built
+11:59:42 | nex_agent.core               | INFO    | Runtime monitor initialized
+11:59:42 | nex_agent.core               | INFO    | Memory system initialized
+11:59:42 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+11:59:42 | nex_agent.core               | INFO    | Command bus initialized
+11:59:42 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/nexclip.db
+11:59:42 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+11:59:42 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+11:59:42 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 1187ms ===
+11:59:42 | nex_agent.core               | INFO    |     agent: 4 tools
+11:59:42 | nex_agent.core               | INFO    |     client: 5 tools
+11:59:42 | nex_agent.core               | INFO    |     config: 3 tools
+11:59:42 | nex_agent.core               | INFO    |     database: 4 tools
+11:59:42 | nex_agent.core               | INFO    |     filesystem: 7 tools
+11:59:42 | nex_agent.core               | INFO    |     network: 3 tools
+11:59:42 | nex_agent.core               | INFO    |     nexearch: 13 tools
+11:59:42 | nex_agent.core               | INFO    |     notification: 4 tools
+11:59:42 | nex_agent.core               | INFO    |     process: 6 tools
+11:59:42 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+11:59:42 | nex_agent.core               | INFO    |     skill: 6 tools
+11:59:42 | nex_agent.core               | INFO    |     storage: 5 tools
+11:59:42 | nex_agent.core               | INFO    |     upload: 2 tools
+11:59:42 | nex_agent.core               | INFO    |     video: 4 tools
+11:59:42 | nex_agent.core               | INFO    |     writing: 6 tools
+11:59:42 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+11:59:42 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+11:59:42 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+11:59:42 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+11:59:42 | nex_agent.server             | INFO    | NotificationMonitor background task started
+12:03:27 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+12:03:27 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+12:03:27 | nex_agent.core               | INFO    | Registered 75 standard tools
+12:03:27 | nex_agent.knowledge_index    | INFO    | Codebase index built: 285 files in 0.4s
+12:03:27 | nex_agent.core               | INFO    | Knowledge index built
+12:03:27 | nex_agent.core               | INFO    | Runtime monitor initialized
+12:03:27 | nex_agent.core               | INFO    | Memory system initialized
+12:03:27 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+12:03:27 | nex_agent.core               | INFO    | Command bus initialized
+12:03:27 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/nexclip.db
+12:03:27 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+12:03:27 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+12:03:27 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 695ms ===
+12:03:27 | nex_agent.core               | INFO    |     agent: 4 tools
+12:03:27 | nex_agent.core               | INFO    |     client: 5 tools
+12:03:27 | nex_agent.core               | INFO    |     config: 3 tools
+12:03:27 | nex_agent.core               | INFO    |     database: 4 tools
+12:03:27 | nex_agent.core               | INFO    |     filesystem: 7 tools
+12:03:27 | nex_agent.core               | INFO    |     network: 3 tools
+12:03:27 | nex_agent.core               | INFO    |     nexearch: 13 tools
+12:03:27 | nex_agent.core               | INFO    |     notification: 4 tools
+12:03:27 | nex_agent.core               | INFO    |     process: 6 tools
+12:03:27 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+12:03:27 | nex_agent.core               | INFO    |     skill: 6 tools
+12:03:27 | nex_agent.core               | INFO    |     storage: 5 tools
+12:03:27 | nex_agent.core               | INFO    |     upload: 2 tools
+12:03:27 | nex_agent.core               | INFO    |     video: 4 tools
+12:03:27 | nex_agent.core               | INFO    |     writing: 6 tools
+12:03:27 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+12:03:27 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+12:03:27 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+12:03:27 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+12:03:27 | nex_agent.server             | INFO    | NotificationMonitor background task started
+12:03:27 | nex_agent.server             | INFO    | === Nex Agent Backend shutting down ===
+12:03:27 | nex_agent.core               | INFO    | === Nex Agent shutting down ===
+12:03:27 | nex_agent.notification_monitor | INFO    | NotificationMonitor stopped
+12:03:32 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+12:03:32 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+12:03:32 | nex_agent.core               | INFO    | Registered 75 standard tools
+12:03:32 | nex_agent.knowledge_index    | INFO    | Codebase index built: 285 files in 0.4s
+12:03:32 | nex_agent.core               | INFO    | Knowledge index built
+12:03:32 | nex_agent.core               | INFO    | Runtime monitor initialized
+12:03:32 | nex_agent.core               | INFO    | Memory system initialized
+12:03:32 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+12:03:32 | nex_agent.core               | INFO    | Command bus initialized
+12:03:33 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/nexclip.db
+12:03:33 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+12:03:33 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+12:03:33 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 664ms ===
+12:03:33 | nex_agent.core               | INFO    |     agent: 4 tools
+12:03:33 | nex_agent.core               | INFO    |     client: 5 tools
+12:03:33 | nex_agent.core               | INFO    |     config: 3 tools
+12:03:33 | nex_agent.core               | INFO    |     database: 4 tools
+12:03:33 | nex_agent.core               | INFO    |     filesystem: 7 tools
+12:03:33 | nex_agent.core               | INFO    |     network: 3 tools
+12:03:33 | nex_agent.core               | INFO    |     nexearch: 13 tools
+12:03:33 | nex_agent.core               | INFO    |     notification: 4 tools
+12:03:33 | nex_agent.core               | INFO    |     process: 6 tools
+12:03:33 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+12:03:33 | nex_agent.core               | INFO    |     skill: 6 tools
+12:03:33 | nex_agent.core               | INFO    |     storage: 5 tools
+12:03:33 | nex_agent.core               | INFO    |     upload: 2 tools
+12:03:33 | nex_agent.core               | INFO    |     video: 4 tools
+12:03:33 | nex_agent.core               | INFO    |     writing: 6 tools
+12:03:33 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+12:03:33 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+12:03:33 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+12:03:33 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+12:03:33 | nex_agent.server             | INFO    | NotificationMonitor background task started
+12:19:22 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+12:19:22 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+12:19:22 | nex_agent.core               | INFO    | Registered 75 standard tools
+12:19:23 | nex_agent.knowledge_index    | INFO    | Codebase index built: 285 files in 0.4s
+12:19:23 | nex_agent.core               | INFO    | Knowledge index built
+12:19:23 | nex_agent.core               | INFO    | Runtime monitor initialized
+12:19:23 | nex_agent.core               | INFO    | Memory system initialized
+12:19:23 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+12:19:23 | nex_agent.core               | INFO    | Command bus initialized
+12:19:23 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/nexclip.db
+12:19:23 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+12:19:23 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+12:19:23 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 673ms ===
+12:19:23 | nex_agent.core               | INFO    |     agent: 4 tools
+12:19:23 | nex_agent.core               | INFO    |     client: 5 tools
+12:19:23 | nex_agent.core               | INFO    |     config: 3 tools
+12:19:23 | nex_agent.core               | INFO    |     database: 4 tools
+12:19:23 | nex_agent.core               | INFO    |     filesystem: 7 tools
+12:19:23 | nex_agent.core               | INFO    |     network: 3 tools
+12:19:23 | nex_agent.core               | INFO    |     nexearch: 13 tools
+12:19:23 | nex_agent.core               | INFO    |     notification: 4 tools
+12:19:23 | nex_agent.core               | INFO    |     process: 6 tools
+12:19:23 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+12:19:23 | nex_agent.core               | INFO    |     skill: 6 tools
+12:19:23 | nex_agent.core               | INFO    |     storage: 5 tools
+12:19:23 | nex_agent.core               | INFO    |     upload: 2 tools
+12:19:23 | nex_agent.core               | INFO    |     video: 4 tools
+12:19:23 | nex_agent.core               | INFO    |     writing: 6 tools
+12:19:23 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+12:19:23 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+12:19:23 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+12:19:23 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+12:19:23 | nex_agent.server             | INFO    | NotificationMonitor background task started
+12:25:46 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+12:25:46 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+12:25:46 | nex_agent.core               | INFO    | Registered 75 standard tools
+12:25:47 | nex_agent.knowledge_index    | INFO    | Codebase index built: 285 files in 0.4s
+12:25:47 | nex_agent.core               | INFO    | Knowledge index built
+12:25:47 | nex_agent.core               | INFO    | Runtime monitor initialized
+12:25:47 | nex_agent.core               | INFO    | Memory system initialized
+12:25:47 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+12:25:47 | nex_agent.core               | INFO    | Command bus initialized
+12:25:47 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/nexclip.db
+12:25:47 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+12:25:47 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+12:25:47 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 693ms ===
+12:25:47 | nex_agent.core               | INFO    |     agent: 4 tools
+12:25:47 | nex_agent.core               | INFO    |     client: 5 tools
+12:25:47 | nex_agent.core               | INFO    |     config: 3 tools
+12:25:47 | nex_agent.core               | INFO    |     database: 4 tools
+12:25:47 | nex_agent.core               | INFO    |     filesystem: 7 tools
+12:25:47 | nex_agent.core               | INFO    |     network: 3 tools
+12:25:47 | nex_agent.core               | INFO    |     nexearch: 13 tools
+12:25:47 | nex_agent.core               | INFO    |     notification: 4 tools
+12:25:47 | nex_agent.core               | INFO    |     process: 6 tools
+12:25:47 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+12:25:47 | nex_agent.core               | INFO    |     skill: 6 tools
+12:25:47 | nex_agent.core               | INFO    |     storage: 5 tools
+12:25:47 | nex_agent.core               | INFO    |     upload: 2 tools
+12:25:47 | nex_agent.core               | INFO    |     video: 4 tools
+12:25:47 | nex_agent.core               | INFO    |     writing: 6 tools
+12:25:47 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+12:25:47 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+12:25:47 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+12:25:47 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+12:25:47 | nex_agent.server             | INFO    | NotificationMonitor background task started
+12:26:50 | nex_agent.llm_provider       | INFO    |   Provider: gemini | model=gemini-3.1-flash-lite-preview | key=AIzaSyByP41d...
+12:26:50 | nex_agent.llm_provider       | INFO    |   Provider: openrouter | model=qwen/qwen3.6-plus:free | key=sk-or-v1-5b8...
+12:26:50 | nex_agent.llm_provider       | INFO    | LLM chain: ['gemini', 'openrouter'] -- active: gemini
+12:26:50 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+12:26:52 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+12:26:54 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+12:26:54 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+12:26:56 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+12:26:56 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+12:29:53 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+12:29:53 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+12:30:09 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+12:30:09 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+12:31:00 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+12:31:01 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (0 total)
+12:31:03 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+12:31:12 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+12:31:12 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+12:31:14 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (2 total)
+12:31:14 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (1 total)
+12:31:17 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (2 total)
+12:31:19 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+12:31:23 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+12:31:25 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+12:31:25 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+12:31:26 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (3 total)
+12:31:26 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (2 total)
+12:31:28 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+12:31:28 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+12:31:29 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (3 total)
+12:31:48 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (2 total)
+12:31:48 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (1 total)
+12:31:48 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (0 total)
+12:37:56 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+12:37:56 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+12:37:56 | nex_agent.core               | INFO    | Registered 75 standard tools
+12:37:57 | nex_agent.knowledge_index    | INFO    | Codebase index built: 285 files in 0.5s
+12:37:57 | nex_agent.core               | INFO    | Knowledge index built
+12:37:57 | nex_agent.core               | INFO    | Runtime monitor initialized
+12:37:57 | nex_agent.core               | INFO    | Memory system initialized
+12:37:57 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+12:37:57 | nex_agent.core               | INFO    | Command bus initialized
+12:37:57 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/nexclip.db
+12:37:57 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+12:37:57 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+12:37:57 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 732ms ===
+12:37:57 | nex_agent.core               | INFO    |     agent: 4 tools
+12:37:57 | nex_agent.core               | INFO    |     client: 5 tools
+12:37:57 | nex_agent.core               | INFO    |     config: 3 tools
+12:37:57 | nex_agent.core               | INFO    |     database: 4 tools
+12:37:57 | nex_agent.core               | INFO    |     filesystem: 7 tools
+12:37:57 | nex_agent.core               | INFO    |     network: 3 tools
+12:37:57 | nex_agent.core               | INFO    |     nexearch: 13 tools
+12:37:57 | nex_agent.core               | INFO    |     notification: 4 tools
+12:37:57 | nex_agent.core               | INFO    |     process: 6 tools
+12:37:57 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+12:37:57 | nex_agent.core               | INFO    |     skill: 6 tools
+12:37:57 | nex_agent.core               | INFO    |     storage: 5 tools
+12:37:57 | nex_agent.core               | INFO    |     upload: 2 tools
+12:37:57 | nex_agent.core               | INFO    |     video: 4 tools
+12:37:57 | nex_agent.core               | INFO    |     writing: 6 tools
+12:37:57 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+12:37:57 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+12:37:57 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+12:37:57 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+12:37:57 | nex_agent.server             | INFO    | NotificationMonitor background task started
+12:38:11 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+12:38:11 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (0 total)
+12:38:14 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+12:38:14 | nex_agent.llm_provider       | INFO    |   Provider: gemini | model=gemini-3.1-flash-lite-preview | key=AIzaSyByP41d...
+12:38:14 | nex_agent.llm_provider       | INFO    |   Provider: openrouter | model=qwen/qwen3.6-plus:free | key=sk-or-v1-5b8...
+12:38:14 | nex_agent.llm_provider       | INFO    | LLM chain: ['gemini', 'openrouter'] -- active: gemini
+19:04:07 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+19:04:07 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+19:04:07 | nex_agent.core               | INFO    | Registered 75 standard tools
+19:04:09 | nex_agent.knowledge_index    | INFO    | Codebase index built: 285 files in 2.2s
+19:04:09 | nex_agent.core               | INFO    | Knowledge index built
+19:04:09 | nex_agent.core               | INFO    | Runtime monitor initialized
+19:04:09 | nex_agent.core               | INFO    | Memory system initialized
+19:04:09 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+19:04:09 | nex_agent.core               | INFO    | Command bus initialized
+19:04:09 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/nexclip.db
+19:04:09 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+19:04:09 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+19:04:09 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 2454ms ===
+19:04:09 | nex_agent.core               | INFO    |     agent: 4 tools
+19:04:09 | nex_agent.core               | INFO    |     client: 5 tools
+19:04:09 | nex_agent.core               | INFO    |     config: 3 tools
+19:04:09 | nex_agent.core               | INFO    |     database: 4 tools
+19:04:09 | nex_agent.core               | INFO    |     filesystem: 7 tools
+19:04:09 | nex_agent.core               | INFO    |     network: 3 tools
+19:04:09 | nex_agent.core               | INFO    |     nexearch: 13 tools
+19:04:09 | nex_agent.core               | INFO    |     notification: 4 tools
+19:04:09 | nex_agent.core               | INFO    |     process: 6 tools
+19:04:09 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+19:04:09 | nex_agent.core               | INFO    |     skill: 6 tools
+19:04:09 | nex_agent.core               | INFO    |     storage: 5 tools
+19:04:09 | nex_agent.core               | INFO    |     upload: 2 tools
+19:04:09 | nex_agent.core               | INFO    |     video: 4 tools
+19:04:09 | nex_agent.core               | INFO    |     writing: 6 tools
+19:04:09 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+19:04:09 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+19:04:09 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+19:04:09 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+19:04:09 | nex_agent.server             | INFO    | NotificationMonitor background task started
+19:05:53 | nex_agent.llm_provider       | INFO    |   Provider: gemini | model=gemini-3.1-flash-lite-preview | key=AIzaSyByP41d...
+19:05:53 | nex_agent.llm_provider       | INFO    |   Provider: openrouter | model=qwen/qwen3.6-plus:free | key=sk-or-v1-5b8...
+19:05:53 | nex_agent.llm_provider       | INFO    | LLM chain: ['gemini', 'openrouter'] -- active: gemini
+19:05:54 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+19:05:57 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+19:05:57 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+19:05:58 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (0 total)
+19:06:00 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+19:23:45 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+19:23:45 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+19:23:45 | nex_agent.core               | INFO    | Registered 75 standard tools
+19:23:46 | nex_agent.knowledge_index    | INFO    | Codebase index built: 291 files in 0.4s
+19:23:46 | nex_agent.core               | INFO    | Knowledge index built
+19:23:46 | nex_agent.core               | INFO    | Runtime monitor initialized
+19:23:46 | nex_agent.core               | INFO    | Memory system initialized
+19:23:46 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+19:23:46 | nex_agent.core               | INFO    | Command bus initialized
+19:23:46 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/nexclip.db
+19:23:46 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+19:23:46 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+19:23:46 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 699ms ===
+19:23:46 | nex_agent.core               | INFO    |     agent: 4 tools
+19:23:46 | nex_agent.core               | INFO    |     client: 5 tools
+19:23:46 | nex_agent.core               | INFO    |     config: 3 tools
+19:23:46 | nex_agent.core               | INFO    |     database: 4 tools
+19:23:46 | nex_agent.core               | INFO    |     filesystem: 7 tools
+19:23:46 | nex_agent.core               | INFO    |     network: 3 tools
+19:23:46 | nex_agent.core               | INFO    |     nexearch: 13 tools
+19:23:46 | nex_agent.core               | INFO    |     notification: 4 tools
+19:23:46 | nex_agent.core               | INFO    |     process: 6 tools
+19:23:46 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+19:23:46 | nex_agent.core               | INFO    |     skill: 6 tools
+19:23:46 | nex_agent.core               | INFO    |     storage: 5 tools
+19:23:46 | nex_agent.core               | INFO    |     upload: 2 tools
+19:23:46 | nex_agent.core               | INFO    |     video: 4 tools
+19:23:46 | nex_agent.core               | INFO    |     writing: 6 tools
+19:23:46 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+19:23:46 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+19:23:46 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+19:23:46 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+19:23:46 | nex_agent.server             | INFO    | NotificationMonitor background task started
+19:23:46 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+19:23:47 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (0 total)
+19:24:26 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+19:24:26 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (0 total)
+19:24:29 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+19:58:54 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+19:58:54 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+19:58:54 | nex_agent.core               | INFO    | Registered 75 standard tools
+19:58:55 | nex_agent.knowledge_index    | INFO    | Codebase index built: 292 files in 0.5s
+19:58:55 | nex_agent.core               | INFO    | Knowledge index built
+19:58:55 | nex_agent.core               | INFO    | Runtime monitor initialized
+19:58:55 | nex_agent.core               | INFO    | Memory system initialized
+19:58:55 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+19:58:55 | nex_agent.core               | INFO    | Command bus initialized
+19:58:55 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/nexclip.db
+19:58:55 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+19:58:55 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+19:58:55 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 721ms ===
+19:58:55 | nex_agent.core               | INFO    |     agent: 4 tools
+19:58:55 | nex_agent.core               | INFO    |     client: 5 tools
+19:58:55 | nex_agent.core               | INFO    |     config: 3 tools
+19:58:55 | nex_agent.core               | INFO    |     database: 4 tools
+19:58:55 | nex_agent.core               | INFO    |     filesystem: 7 tools
+19:58:55 | nex_agent.core               | INFO    |     network: 3 tools
+19:58:55 | nex_agent.core               | INFO    |     nexearch: 13 tools
+19:58:55 | nex_agent.core               | INFO    |     notification: 4 tools
+19:58:55 | nex_agent.core               | INFO    |     process: 6 tools
+19:58:55 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+19:58:55 | nex_agent.core               | INFO    |     skill: 6 tools
+19:58:55 | nex_agent.core               | INFO    |     storage: 5 tools
+19:58:55 | nex_agent.core               | INFO    |     upload: 2 tools
+19:58:55 | nex_agent.core               | INFO    |     video: 4 tools
+19:58:55 | nex_agent.core               | INFO    |     writing: 6 tools
+19:58:55 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+19:58:55 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+19:58:55 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+19:58:55 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+19:58:55 | nex_agent.server             | INFO    | NotificationMonitor background task started
+19:59:09 | nex_agent.llm_provider       | INFO    |   Provider: gemini | model=gemini-3.1-flash-lite-preview | key=AIzaSyByP41d...
+19:59:09 | nex_agent.llm_provider       | INFO    |   Provider: openrouter | model=qwen/qwen3.6-plus:free | key=sk-or-v1-5b8...
+19:59:09 | nex_agent.llm_provider       | INFO    | LLM chain: ['gemini', 'openrouter'] -- active: gemini
+19:59:10 | nex_agent.websocket          | INFO    | WebSocket connected for user anonymou... (1 total)
+19:59:10 | nex_agent.websocket          | INFO    | WebSocket disconnected for user anonymou... (0 total)
+19:59:28 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+19:59:30 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (0 total)
+19:59:31 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+20:36:56 | nex_agent.server             | INFO    | === Nex Agent Backend v4.0 starting on port 8001 ===
+20:36:56 | nex_agent.core               | INFO    | === Nex Agent v4.0 - Starting Up ===
+20:36:56 | nex_agent.core               | INFO    | Registered 75 standard tools
+20:36:57 | nex_agent.knowledge_index    | INFO    | Codebase index built: 298 files in 0.5s
+20:36:57 | nex_agent.core               | INFO    | Knowledge index built
+20:36:57 | nex_agent.core               | INFO    | Runtime monitor initialized
+20:36:57 | nex_agent.core               | INFO    | Memory system initialized
+20:36:57 | nex_agent.command_bus        | INFO    | Agent registered: Nex Agent (nex_agent) — Level SOVEREIGN
+20:36:57 | nex_agent.core               | INFO    | Command bus initialized
+20:36:57 | nex_agent.streaming_manager  | INFO    | StreamingManager initialized with DB: C:\Users\Vedsa\Desktop\AI Agents\NexClip\backend/nexclip.db
+20:36:57 | nex_agent.core               | INFO    | Streaming manager initialized — DB tables verified
+20:36:57 | nex_agent.core               | INFO    | Conversation engine wired with tool executor
+20:36:57 | nex_agent.core               | INFO    | === Nex Agent ONLINE - 75 tools across 15 categories - 714ms ===
+20:36:57 | nex_agent.core               | INFO    |     agent: 4 tools
+20:36:57 | nex_agent.core               | INFO    |     client: 5 tools
+20:36:57 | nex_agent.core               | INFO    |     config: 3 tools
+20:36:57 | nex_agent.core               | INFO    |     database: 4 tools
+20:36:57 | nex_agent.core               | INFO    |     filesystem: 7 tools
+20:36:57 | nex_agent.core               | INFO    |     network: 3 tools
+20:36:57 | nex_agent.core               | INFO    |     nexearch: 13 tools
+20:36:57 | nex_agent.core               | INFO    |     notification: 4 tools
+20:36:57 | nex_agent.core               | INFO    |     process: 6 tools
+20:36:57 | nex_agent.core               | INFO    |     self_expansion: 3 tools
+20:36:57 | nex_agent.core               | INFO    |     skill: 6 tools
+20:36:57 | nex_agent.core               | INFO    |     storage: 5 tools
+20:36:57 | nex_agent.core               | INFO    |     upload: 2 tools
+20:36:57 | nex_agent.core               | INFO    |     video: 4 tools
+20:36:57 | nex_agent.core               | INFO    |     writing: 6 tools
+20:36:57 | nex_agent.agent_bus          | INFO    | AgentBus initialized
+20:36:57 | nex_agent.agent_bus          | INFO    | 🔗 [System → System] (pipeline_event) Nex Agent v4.0 started — Agent Bus online
+20:36:57 | nex_agent.server             | INFO    | AgentBus initialized and ready for monitoring
+20:36:57 | nex_agent.notification_monitor | INFO    | NotificationMonitor started
+20:36:57 | nex_agent.server             | INFO    | NotificationMonitor background task started
+20:37:00 | nex_agent.agent_bus          | INFO    | Agent Monitor connected (1 total)
+20:37:01 | nex_agent.agent_bus          | INFO    | Agent Monitor disconnected (0 total)

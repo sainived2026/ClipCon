@@ -1,0 +1,3 @@
+﻿"""
+ClipCon — Config Module
+"""

@@ -1,0 +1,181 @@
+/* ═══════════════════════════════════════════════════════════════
+   Nex Agent — Premium Design System (Copper/Peach)
+   ═══════════════════════════════════════════════════════════════ */
+
+:root {
+    /* Background System */
+    --nex-bg-void: #000000;
+    --nex-bg-base: #0E120F; /* Match Global cc-bg */
+    --nex-bg-surface: #141A16; /* Match Global cc-bg-card */
+    --nex-bg-elevated: #1B2420;
+    --nex-bg-overlay: rgba(20, 26, 22, 0.85);
+
+    /* Border System */
+    --nex-border-subtle: rgba(214, 140, 69, 0.08);
+    --nex-border-default: rgba(214, 140, 69, 0.15);
+    --nex-border-strong: rgba(214, 140, 69, 0.3);
+    --nex-border-glow: rgba(214, 140, 69, 0.5);
+
+    /* Accent System - Copper Focus */
+    --nex-accent: #D68C45; /* Copper */
+    --nex-accent-secondary: #FFC9B9; /* Peach */
+    --nex-accent-cyan: #FEFEE3; /* Cream */
+    --nex-accent-success: #4C956C; /* Green */
+    --nex-accent-warning: #D68C45;
+    --nex-accent-critical: #C74B50;
+
+    /* Glow Colors */
+    --nex-glow-indigo: rgba(214, 140, 69, 0.15); /* Re-mapped to Copper */
+    --nex-glow-violet: rgba(255, 201, 185, 0.12); /* Re-mapped to Peach */
+    --nex-glow-cyan: rgba(254, 254, 227, 0.12); /* Re-mapped to Cream */
+    --nex-glow-green: rgba(76, 149, 108, 0.12);
+
+    /* Text System */
+    --nex-text-primary: #F0EDD8; /* Creamy White */
+    --nex-text-secondary: #96A68E;
+    --nex-text-tertiary: #5C7060;
+    --nex-text-accent: #D68C45;
+    --nex-text-code: #FFC9B9;
+}
+
+/* ── Hidden Scrollbar ──────────────── */
+html, body, body > div, main, .nex-scroll {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+html::-webkit-scrollbar, body::-webkit-scrollbar, body > div::-webkit-scrollbar, main::-webkit-scrollbar, .nex-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+/* ── Avatar Animations (Re-mapped to image container) ── */
+@keyframes nex-ring-rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes nex-pulse-glow {
+    0%, 100% { opacity: 0.5; box-shadow: 0 0 15px var(--nex-glow-indigo); }
+    50% { opacity: 1; box-shadow: 0 0 30px var(--nex-accent); }
+}
+
+@keyframes nex-respond-wave {
+    0% { transform: scale(1); opacity: 0.8; }
+    100% { transform: scale(1.5); opacity: 0; }
+}
+
+/* ── Avatar Image Wrapper ── */
+.nex-img-avatar {
+    border-radius: 50%;
+    border: 2px solid transparent;
+    padding: 2px;
+    background: linear-gradient(135deg, var(--nex-accent), var(--nex-accent-secondary));
+    position: relative;
+    z-index: 10;
+}
+.nex-avatar-idle .nex-img-avatar {
+    animation: nex-pulse-glow 5s ease-in-out infinite;
+}
+.nex-avatar-thinking .nex-img-avatar {
+    animation: nex-pulse-glow 2s ease-in-out infinite;
+}
+.nex-avatar-responding .nex-img-avatar {
+    animation: nex-pulse-glow 1s ease-in-out infinite;
+}
+.nex-avatar-responding::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 1px solid var(--nex-accent);
+    animation: nex-respond-wave 1.5s ease-out infinite;
+    z-index: 1;
+}
+
+/* ── Glassmorphism ────────────────────────────────────────────── */
+.nex-glass {
+    background: rgba(20, 26, 22, 0.75);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--nex-border-subtle);
+}
+
+/* ── Cursor Blink ────────────────────────────────── */
+@keyframes nex-cursor-blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+.nex-cursor::after {
+    content: '▋';
+    color: var(--nex-accent);
+    animation: nex-cursor-blink 1s step-end infinite;
+    margin-left: 2px;
+}
+
+/* ── Quick Action Chip ────────────────────────────────────────── */
+.nex-chip {
+    background: rgba(214, 140, 69, 0.08);
+    border: 1px solid rgba(214, 140, 69, 0.25);
+    border-radius: 9999px;
+    padding: 6px 14px;
+    font-size: 13px;
+    color: var(--nex-text-accent);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+    backdrop-filter: blur(8px);
+}
+.nex-chip:hover {
+    background: rgba(214, 140, 69, 0.15);
+    border-color: rgba(214, 140, 69, 0.5);
+    box-shadow: 0 0 16px rgba(214, 140, 69, 0.2);
+    transform: translateY(-1px);
+}
+
+/* ── Thinking Dots ────────────────────────────────────────────── */
+@keyframes nex-dot-pulse {
+    0%, 80%, 100% { opacity: 0.3; transform: scale(0.8); }
+    40% { opacity: 1; transform: scale(1); background: var(--nex-accent-secondary); }
+}
+.nex-dot { animation: nex-dot-pulse 1.4s ease-in-out infinite; background: var(--nex-accent); }
+.nex-dot:nth-child(2) { animation-delay: 0.2s; }
+.nex-dot:nth-child(3) { animation-delay: 0.4s; }
+
+/* ── Rich Response Cards ──────────────────────────────────────── */
+.nex-card {
+    background: var(--nex-bg-surface);
+    border: 1px solid var(--nex-border-default);
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 8px 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+.nex-card-header {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--nex-border-subtle);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--nex-text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: rgba(255,255,255,0.02);
+}
+.nex-card-body {
+    padding: 14px;
+}
+
+/* ── Conversation Sidebar Item ────────────────────────────────── */
+.nex-conv-item {
+    padding: 10px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border-left: 2px solid transparent;
+    margin-bottom: 2px;
+}
+.nex-conv-item:hover {
+    background: rgba(255,255,255,0.03);
+}
+.nex-conv-item.active {
+    background: rgba(214, 140, 69, 0.08);
+    border-left-color: var(--nex-accent);
+}
