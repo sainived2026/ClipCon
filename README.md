@@ -1,4 +1,4 @@
-﻿# 🎬 ClipCon + Nexearch — AI Content Engine
+# 🎬 ClipCon + Nexearch — AI Content Engine
 
 **ClipCon** is a production-grade SaaS that transforms long-form video into viral short-form clips using AI.
 **Nexearch** is the autonomous intelligence engine that makes it self-evolving — scraping, analyzing, learning, and publishing across 6 social platforms.
@@ -172,10 +172,9 @@ See `.env` for all configurable variables. Key sections:
 
 Proprietary — All rights reserved.
 
+---
 
-
-Nex generate 12 clips out of this video: 'https://youtu.be/ULvplwBTbQk?si=ygqeRw0kpPP_b_Ny' and name the project ClipAura Test 1, after all clips generated successfully, take top 6 clips than apply any caption style to all of those 6 clips, than add a client named 'Ved_Saini-Clip_Aura', than upload those 6 clips on instagram one by one ( Upload via playwright, instagram username:'clipaura2026@gmail.com', and password:'ClipAura.com' )...!
-
-
-This dashboard page that shows all the uploads it must livetime update the Projects pipeline, currently I need to refresh the page to see that Transcription is done Analyzing in progress ( Because before refreshing the page, it is still showing Transcription in the frontend )...!
-And I want same with Projects Page livetime updating all the projects progress...!
+<p align="center">
+  <strong>Built for NexRyzen</strong> · AI-powered content intelligence at scale.<br/>
+  <em>Powered by Gemini · Anthropic · OpenAI · Ved Saini · 2026</em>
+</p>
